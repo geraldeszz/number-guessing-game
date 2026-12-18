@@ -1,23 +1,27 @@
 # Number Guessing Game
 
-Jogo de adivinhação em Python, feito para praticar lógica de programação.
+A number guessing game in Python, built to practice programming logic.
 
-O programa sorteia um número de 1 a 100 e o jogador tem 7 tentativas. A cada erro, o jogo diz se o número sorteado é maior ou menor que o chute e quantas chances restam. Se o jogador digitar algo que não é número, o jogo pede de novo sem quebrar.
+The program picks a number from 1 to 100 and the player has 7 attempts. After each wrong guess, the game says whether the secret number is higher or lower and how many attempts are left. If the player types something that is not a number, the game asks again instead of crashing.
 
-## Como rodar
+## How to run
 
 ```bash
 python number_guessing_game.py
 ```
 
-## O que foi praticado
+## What was practiced
 
-- `for` com `range` para controlar as tentativas
-- `try`/`except` para tratar entrada inválida
-- `continue` e `break` para controlar o laço
-- `else` do `for` para detectar quando as tentativas acabam
-- f-strings para as mensagens do jogo
+- `for` with `range` to control the attempts
+- `try`/`except` for invalid input handling
+- `continue` and `break` for loop control
+- `for`/`else` to detect when the attempts run out
+- f-strings for the game messages
 
 ---
 
-A number guessing game in Python, built to practice programming logic. The program picks a number from 1 to 100 and the player has 7 attempts, with higher/lower hints after each guess and graceful handling of invalid input.
+## Em português
+
+Jogo de adivinhação em Python, feito para praticar lógica de programação. O programa sorteia um número de 1 a 100 e o jogador tem 7 tentativas, com dicas de maior ou menor a cada erro e tratamento de entrada inválida sem quebrar o jogo.
+
+Para rodar, basta ter o Python 3 instalado e executar `python number_guessing_game.py`.
